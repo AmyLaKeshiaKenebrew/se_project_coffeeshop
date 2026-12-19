@@ -28,7 +28,6 @@
 .header__description {
     margin: 20px 0 0;
     max-width: 683px;
-    /* TODO: font styles */
 }
 
 .header__image {
@@ -47,6 +46,5 @@
 }
 
 .header__paragraph {
-     /* TODO: font styles */
     margin: 0;
 }
