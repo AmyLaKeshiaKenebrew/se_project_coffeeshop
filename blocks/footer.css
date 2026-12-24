@@ -15,8 +15,11 @@
   height: 39px;
 }
 
-.footer__column-heading {
+.footer__social-heading {
   margin: 0 0 20px;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 20px;
 }
 
 .footer__list {
@@ -42,5 +45,5 @@
 }
 
 .footer__copyright {
-  margin: 108px 0 0;
+  margin: 100px 0 0;
 }
